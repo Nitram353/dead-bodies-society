@@ -1,14 +1,14 @@
 [
   {
-    "id": "undaunted",
-    "title": "Undaunted",
-    "author": "Stephen Ambrose",
-    "year": 2024,
-    "pages": 320,
+    "id": "undaunted-courage",
+    "title": "Undaunted Courage",
+    "author": "Stephen E. Ambrose",
+    "year": 1996,
+    "pages": 521,
     "genre": "Non-Fiction",
     "status": "reading",
-    "cover": "assets/images/book-placeholder.svg",
-    "description": "A gripping account of courage and determination in the face of overwhelming odds. Stephen Ambrose brings history to life with his masterful storytelling."
+    "cover": "assets/images/undaunted-courage-cover.jpg",
+    "description": "The pioneering first mission to explore America's wild frontier. Stephen E. Ambrose tells the story of Meriwether Lewis and the Lewis and Clark expedition — a tale of courage, discovery, and the opening of the American West."
   },
   {
     "id": "some-people-need-killing",
