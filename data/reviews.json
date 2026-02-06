@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rev-1",
+    "bookId": "some-people-need-killing",
+    "memberName": "Martin Fleming",
+    "rating": 5,
+    "text": "Absolutely harrowing and essential reading. Evangelista's courage in reporting this story is matched only by her skill in telling it. This book will stay with me for a long time.",
+    "timestamp": "2026-01-20T18:30:00"
+  },
+  {
+    "id": "rev-2",
+    "bookId": "some-people-need-killing",
+    "memberName": "Constantinos Shiatis",
+    "rating": 4,
+    "text": "Powerful investigative journalism. Dense at times but the human stories at its core are unforgettable. A necessary but difficult read.",
+    "timestamp": "2026-01-22T20:15:00"
+  },
+  {
+    "id": "rev-3",
+    "bookId": "some-people-need-killing",
+    "memberName": "Brett Rierson",
+    "rating": 5,
+    "text": "One of the most important books I've read this year. The writing is precise and devastating. Everyone should read this.",
+    "timestamp": "2026-01-25T14:00:00"
+  }
+]

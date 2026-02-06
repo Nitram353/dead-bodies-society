@@ -1,0 +1,333 @@
+.page-hero {
+  text-align: center;
+  padding-top: var(--space-3xl);
+  padding-bottom: var(--space-xl);
+}
+
+.page-hero h1 {
+  margin-bottom: var(--space-sm);
+}
+
+.page-subtitle {
+  font-size: var(--text-xl);
+  color: var(--color-text-dim);
+}
+
+/* Member Identity */
+.member-identity {
+  max-width: 500px;
+  margin: 0 auto var(--space-xl);
+  text-align: center;
+}
+
+.member-identity h4 {
+  margin-bottom: var(--space-xs);
+}
+
+.member-identity p {
+  margin: 0 auto var(--space-lg);
+  font-size: var(--text-sm);
+}
+
+.identity-controls {
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+/* Create Poll */
+.create-poll {
+  max-width: 600px;
+  margin: 0 auto var(--space-xl);
+}
+
+.create-poll h4 {
+  margin-bottom: var(--space-xs);
+}
+
+.create-poll > p {
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-xl);
+}
+
+.time-slots-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.time-slot-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-cosmos);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.time-slot-remove {
+  color: var(--color-text-dim);
+  font-size: var(--text-lg);
+  padding: 0 var(--space-sm);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.time-slot-remove:hover {
+  color: var(--color-error);
+}
+
+.add-slot-row {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-end;
+}
+
+.add-slot-row .form-input {
+  flex: 1;
+}
+
+/* Poll Header */
+.poll-header {
+  margin-bottom: var(--space-xl);
+}
+
+.poll-header h4 {
+  margin-bottom: var(--space-xs);
+}
+
+.poll-actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+/* Availability Grid */
+.poll-grid-wrapper {
+  overflow-x: auto;
+  margin-bottom: var(--space-xl);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  background: var(--color-dark-nebula);
+}
+
+.poll-grid {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.poll-grid th,
+.poll-grid td {
+  padding: var(--space-md);
+  text-align: center;
+  border: 1px solid var(--color-border);
+  min-width: 120px;
+}
+
+.poll-grid thead th {
+  background: var(--color-cosmos);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.poll-grid thead .slot-date {
+  display: block;
+  font-size: var(--text-sm);
+  font-family: var(--font-mono);
+  color: var(--color-text-primary);
+  text-transform: none;
+  letter-spacing: 0;
+  margin-bottom: 2px;
+}
+
+.poll-grid thead .slot-time {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-dim);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.poll-grid tbody td:first-child {
+  font-weight: 600;
+  color: var(--color-text-primary);
+  text-align: left;
+  white-space: nowrap;
+  background: var(--color-cosmos);
+}
+
+.poll-grid .cell-vote {
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  user-select: none;
+  position: relative;
+}
+
+.poll-grid .cell-vote:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.cell-available {
+  background: rgba(57, 210, 192, 0.15) !important;
+  color: var(--color-nebula-cyan);
+  font-weight: 600;
+}
+
+.cell-maybe {
+  background: rgba(240, 192, 64, 0.12) !important;
+  color: var(--color-star-gold);
+  font-weight: 600;
+}
+
+.cell-unavailable {
+  color: var(--color-text-dim);
+}
+
+/* Totals row */
+.poll-grid tfoot td {
+  background: var(--color-cosmos);
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.poll-grid tfoot td:first-child {
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+}
+
+.poll-grid tfoot .best-slot {
+  color: var(--color-nebula-cyan);
+  background: rgba(57, 210, 192, 0.1) !important;
+  box-shadow: inset 0 0 12px rgba(57, 210, 192, 0.1);
+}
+
+/* Confirm Section */
+.confirm-section {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.confirm-section h4 {
+  margin-bottom: var(--space-sm);
+}
+
+.confirm-section p {
+  margin: 0 auto var(--space-lg);
+  font-size: var(--text-sm);
+}
+
+/* Confirmed Meeting */
+.confirmed-meeting {
+  max-width: 600px;
+  margin: 0 auto var(--space-2xl);
+  text-align: center;
+  border-color: var(--color-nebula-cyan);
+  box-shadow: 0 0 20px rgba(57, 210, 192, 0.15);
+}
+
+.confirmed-meeting h3 {
+  color: var(--color-nebula-cyan);
+  margin-bottom: var(--space-lg);
+}
+
+.confirmed-details {
+  display: flex;
+  gap: var(--space-2xl);
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.confirmed-datetime {
+  font-family: var(--font-mono);
+  font-size: var(--text-lg);
+  color: var(--color-text-primary);
+}
+
+.meta-label {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+  margin-bottom: var(--space-sm);
+}
+
+/* Flatpickr dark theme overrides */
+.flatpickr-calendar {
+  background: var(--color-dark-nebula) !important;
+  border: 1px solid var(--color-border) !important;
+  box-shadow: var(--shadow-card) !important;
+}
+
+.flatpickr-day {
+  color: var(--color-text-secondary) !important;
+  border-radius: var(--border-radius) !important;
+}
+
+.flatpickr-day:hover {
+  background: var(--color-cosmos) !important;
+  border-color: var(--color-border) !important;
+}
+
+.flatpickr-day.selected {
+  background: var(--color-nebula-purple) !important;
+  border-color: var(--color-nebula-purple) !important;
+  color: var(--color-text-primary) !important;
+}
+
+.flatpickr-months .flatpickr-month {
+  color: var(--color-text-primary) !important;
+}
+
+.flatpickr-current-month .flatpickr-monthDropdown-months {
+  background: var(--color-dark-nebula) !important;
+  color: var(--color-text-primary) !important;
+}
+
+.flatpickr-time input {
+  color: var(--color-text-primary) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .poll-actions {
+    flex-direction: column;
+  }
+
+  .poll-header .flex-between {
+    flex-direction: column;
+    gap: var(--space-md);
+    text-align: center;
+  }
+
+  .poll-actions {
+    justify-content: center;
+  }
+
+  .add-slot-row {
+    flex-direction: column;
+  }
+
+  .confirmed-details {
+    flex-direction: column;
+    gap: var(--space-lg);
+  }
+}

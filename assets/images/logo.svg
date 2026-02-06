@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Skull shape -->
+  <ellipse cx="24" cy="20" rx="14" ry="16" fill="#1c2333" stroke="#7b2d8e" stroke-width="1.5"/>
+  <!-- Eyes -->
+  <ellipse cx="18" cy="18" rx="4" ry="4.5" fill="#0a0a0f"/>
+  <ellipse cx="30" cy="18" rx="4" ry="4.5" fill="#0a0a0f"/>
+  <!-- Eye glow -->
+  <ellipse cx="18" cy="18" rx="2" ry="2.2" fill="#39d2c0" opacity="0.8"/>
+  <ellipse cx="30" cy="18" rx="2" ry="2.2" fill="#39d2c0" opacity="0.8"/>
+  <!-- Nose -->
+  <path d="M22 24 L24 27 L26 24" stroke="#30363d" stroke-width="1.2" fill="none"/>
+  <!-- Jaw -->
+  <path d="M14 28 Q24 36 34 28" stroke="#7b2d8e" stroke-width="1.5" fill="none"/>
+  <!-- Teeth lines -->
+  <line x1="19" y1="28.5" x2="19" y2="31" stroke="#30363d" stroke-width="0.8"/>
+  <line x1="24" y1="30" x2="24" y2="33" stroke="#30363d" stroke-width="0.8"/>
+  <line x1="29" y1="28.5" x2="29" y2="31" stroke="#30363d" stroke-width="0.8"/>
+  <!-- Stars around skull -->
+  <circle cx="6" cy="8" r="1" fill="#e6edf3" opacity="0.9"/>
+  <circle cx="42" cy="6" r="0.8" fill="#e6edf3" opacity="0.7"/>
+  <circle cx="4" cy="38" r="0.6" fill="#e6edf3" opacity="0.5"/>
+  <circle cx="44" cy="40" r="1" fill="#e6edf3" opacity="0.8"/>
+  <circle cx="24" cy="3" r="0.7" fill="#f0c040" opacity="0.9"/>
+  <!-- Orbital ring -->
+  <ellipse cx="24" cy="24" rx="22" ry="8" fill="none" stroke="#1f6feb" stroke-width="0.5" opacity="0.4" transform="rotate(-20 24 24)"/>
+</svg>

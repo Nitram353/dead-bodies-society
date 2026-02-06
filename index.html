@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dead Bodies Society</title>
+  <meta name="description" content="The Dead Bodies Society - A book club exploring the final frontiers of literature, one page at a time.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="star-field" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/logo.svg" alt="" width="36" height="36">
+        <span>DBS</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="members.html">Members</a>
+        <a href="books.html">Books</a>
+        <a href="meeting.html">Next Meeting</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content animate-fade-in-up">
+        <h1 class="hero-title animate-text-glow">The Dead Bodies<br>Society</h1>
+        <p class="hero-tagline">Exploring the final frontiers of literature, one page at a time.</p>
+        <div class="hero-actions">
+          <a href="books.html" class="btn btn-primary animate-glow-pulse">View Reading List</a>
+          <a href="meeting.html" class="btn btn-secondary">Next Meeting</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currently Reading -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Currently Reading</h2>
+          <p>What we're diving into right now</p>
+        </div>
+        <div class="current-book-card card">
+          <div class="current-book-inner">
+            <div class="current-book-cover">
+              <img src="assets/images/book-placeholder.svg" alt="Undaunted book cover" loading="lazy">
+              <span class="badge badge-reading">Reading Now</span>
+            </div>
+            <div class="current-book-info">
+              <h3>Undaunted</h3>
+              <p class="book-author">by Stephen Ambrose</p>
+              <p class="book-desc">A gripping account of courage and determination in the face of overwhelming odds. Stephen Ambrose brings history to life with his masterful storytelling.</p>
+              <a href="books.html" class="btn btn-primary btn-sm">See All Books</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Last Read -->
+    <div class="divider container"></div>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Last Read</h2>
+          <p>Our most recent completed book</p>
+        </div>
+        <div class="last-book-card card">
+          <div class="current-book-inner">
+            <div class="current-book-cover">
+              <img src="assets/images/book-placeholder.svg" alt="Some People Need Killing book cover" loading="lazy">
+              <span class="badge badge-read">Completed</span>
+            </div>
+            <div class="current-book-info">
+              <h3>Some People Need Killing</h3>
+              <p class="book-author">by Patricia Evangelista</p>
+              <p class="book-desc">A searing investigation into extrajudicial killings. Patricia Evangelista's courageous journalism exposes the human cost of a brutal campaign.</p>
+              <div class="last-book-rating">
+                <span class="stars" aria-label="4.7 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-text">4.7 average from 3 reviews</span>
+              </div>
+              <a href="books.html" class="btn btn-primary btn-sm">Read Reviews</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Meeting Teaser -->
+    <div class="divider container"></div>
+    <section class="section">
+      <div class="container">
+        <div class="meeting-teaser card text-center">
+          <h3>Next Meeting</h3>
+          <p>Vote on the best time for our next gathering</p>
+          <a href="meeting.html" class="btn btn-glow">Schedule Meeting</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> The Dead Bodies Society</p>
+      <p class="footer-tagline">Made with starlight</p>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

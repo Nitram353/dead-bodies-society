@@ -1,0 +1,64 @@
+:root {
+  /* Primary palette -- deep space */
+  --color-void: #0a0a0f;
+  --color-deep-space: #0d1117;
+  --color-dark-nebula: #161b22;
+  --color-cosmos: #1c2333;
+
+  /* Accent palette -- nebula glow */
+  --color-nebula-purple: #7b2d8e;
+  --color-nebula-blue: #1f6feb;
+  --color-nebula-cyan: #39d2c0;
+  --color-nebula-pink: #f778ba;
+  --color-star-gold: #f0c040;
+
+  /* Text hierarchy */
+  --color-text-primary: #e6edf3;
+  --color-text-secondary: #8b949e;
+  --color-text-dim: #484f58;
+
+  /* Functional */
+  --color-border: #30363d;
+  --color-glow: rgba(31, 111, 235, 0.15);
+  --color-success: #39d2c0;
+  --color-warning: #f0c040;
+  --color-error: #f85149;
+
+  /* Spacing scale */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+
+  /* Typography */
+  --font-display: 'Orbitron', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Font sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-hero: clamp(2.5rem, 6vw, 5rem);
+
+  /* Effects */
+  --border-radius: 8px;
+  --border-radius-lg: 16px;
+  --shadow-glow: 0 0 20px rgba(123, 45, 142, 0.3);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4);
+  --transition-fast: 150ms ease;
+  --transition-base: 300ms ease;
+
+  /* Layout */
+  --container-max: 1200px;
+  --container-padding: var(--space-lg);
+  --nav-height: 70px;
+}

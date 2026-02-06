@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Next Meeting | The Dead Bodies Society</title>
+  <meta name="description" content="Schedule and vote on the next Dead Bodies Society book club meeting.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages/meeting.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <!-- Flatpickr -->
+  <link rel="stylesheet" href="vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="vendor/flatpickr/themes/dark.css">
+</head>
+<body>
+  <canvas id="star-field" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/logo.svg" alt="" width="36" height="36">
+        <span>DBS</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="members.html">Members</a>
+        <a href="books.html">Books</a>
+        <a href="meeting.html">Next Meeting</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section page-hero">
+      <div class="container">
+        <h1 class="animate-fade-in-up">Next Meeting</h1>
+        <p class="page-subtitle animate-fade-in-up delay-1">Find the time that works for everyone</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Confirmed Meeting Display (hidden until meeting confirmed) -->
+        <div id="confirmed-meeting" class="confirmed-meeting card" style="display: none;">
+          <h3>Meeting Confirmed</h3>
+          <div class="confirmed-details">
+            <div class="confirmed-time">
+              <span class="meta-label">Date &amp; Time</span>
+              <span id="confirmed-datetime" class="confirmed-datetime"></span>
+            </div>
+            <div class="confirmed-link">
+              <span class="meta-label">Video Call</span>
+              <a id="confirmed-meet-link" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Join Google Meet</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Member Identity -->
+        <div class="member-identity card animate-fade-in-up">
+          <h4>Who are you?</h4>
+          <p>Select your name to vote on meeting times</p>
+          <div class="identity-controls">
+            <select id="member-select" class="form-select">
+              <option value="" disabled selected>Select your name</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Poll Section -->
+        <div id="poll-section" style="display: none;">
+          <!-- Create Poll -->
+          <div id="create-poll-section" class="create-poll card animate-fade-in-up delay-1">
+            <h4>Create a New Poll</h4>
+            <p>Propose time slots for the next meeting</p>
+            <div class="form-group">
+              <label for="poll-title" class="form-label">Meeting Title</label>
+              <input type="text" id="poll-title" class="form-input" placeholder="e.g., February Book Discussion" value="">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Proposed Times</label>
+              <div id="time-slots-list" class="time-slots-list"></div>
+              <div class="add-slot-row">
+                <input type="text" id="new-slot-input" class="form-input" placeholder="Click to pick a date and time">
+                <button id="add-slot-btn" class="btn btn-secondary btn-sm">Add Slot</button>
+              </div>
+            </div>
+            <button id="create-poll-btn" class="btn btn-glow">Create Poll</button>
+          </div>
+
+          <!-- Active Poll -->
+          <div id="active-poll-section" style="display: none;" class="animate-fade-in-up">
+            <div class="poll-header card">
+              <div class="flex-between">
+                <div>
+                  <h4 id="poll-title-display"></h4>
+                  <p id="poll-status-text" style="color: var(--color-text-dim); font-size: var(--text-sm);"></p>
+                </div>
+                <div class="poll-actions">
+                  <button id="copy-link-btn" class="btn btn-secondary btn-sm">Copy Link</button>
+                  <button id="send-invites-btn" class="btn btn-secondary btn-sm">Send Invites</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Availability Grid -->
+            <div class="poll-grid-wrapper">
+              <table id="poll-grid" class="poll-grid">
+                <thead id="poll-grid-head"></thead>
+                <tbody id="poll-grid-body"></tbody>
+                <tfoot id="poll-grid-foot"></tfoot>
+              </table>
+            </div>
+
+            <!-- Confirm Meeting -->
+            <div id="confirm-section" class="confirm-section card" style="display: none;">
+              <h4>Ready to confirm?</h4>
+              <p>The most popular time slot is highlighted. Click confirm to schedule the meeting.</p>
+              <button id="confirm-meeting-btn" class="btn btn-glow">Confirm &amp; Create Meeting</button>
+            </div>
+
+            <!-- New Poll -->
+            <div class="new-poll-option text-center" style="margin-top: var(--space-xl);">
+              <button id="new-poll-btn" class="btn btn-secondary btn-sm">Create New Poll</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> The Dead Bodies Society</p>
+      <p class="footer-tagline">Made with starlight</p>
+    </div>
+  </footer>
+
+  <!-- External Services (load only if configured) -->
+  <script src="js/config.js"></script>
+  <!-- Firebase SDK (uncomment when Firebase is configured) -->
+  <!-- <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script> -->
+  <!-- <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script> -->
+  <!-- <script src="js/firebase-init.js"></script> -->
+  <!-- EmailJS SDK (uncomment when EmailJS is configured) -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script> -->
+  <!-- Google Identity Services (uncomment when Google Calendar is configured) -->
+  <!-- <script src="https://accounts.google.com/gsi/client"></script> -->
+
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="vendor/flatpickr/flatpickr.min.js"></script>
+  <script src="js/meeting-poll.js"></script>
+  <script src="js/meeting-calendar.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

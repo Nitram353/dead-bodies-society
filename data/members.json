@@ -1,0 +1,62 @@
+[
+  {
+    "id": "martin-fleming",
+    "name": "Martin Fleming",
+    "email": "martinffleming@gmail.com",
+    "role": "Founder",
+    "avatar": "assets/images/placeholder-avatar.svg",
+    "bio": "Founded the Dead Bodies Society with a passion for books that challenge perspectives and spark fierce debate.",
+    "favoriteBook": "Dune by Frank Herbert",
+    "joined": "2024-01-15"
+  },
+  {
+    "id": "constantinos-shiatis",
+    "name": "Constantinos Shiatis",
+    "email": "c.shiatis@btinternet.com",
+    "role": "Chief Bookworm",
+    "avatar": "assets/images/placeholder-avatar.svg",
+    "bio": "Never met a page-turner they didn't devour in a single sitting. Brings the strongest opinions to every discussion.",
+    "favoriteBook": "The Left Hand of Darkness by Ursula K. Le Guin",
+    "joined": "2024-02-01"
+  },
+  {
+    "id": "brett-rierson",
+    "name": "Brett Rierson",
+    "email": "brett.rierson@gmail.com",
+    "role": "The Contrarian",
+    "avatar": "assets/images/placeholder-avatar.svg",
+    "bio": "Exists to challenge the consensus. If everyone loves it, expect a meticulously argued takedown.",
+    "favoriteBook": "Neuromancer by William Gibson",
+    "joined": "2024-03-10"
+  },
+  {
+    "id": "yves-rogivue",
+    "name": "Yves Rogivue",
+    "email": "yrogivue@gmail.com",
+    "role": "Genre Guardian",
+    "avatar": "assets/images/placeholder-avatar.svg",
+    "bio": "Keeps the reading list adventurous and diverse. Has an encyclopedic knowledge of every subgenre imaginable.",
+    "favoriteBook": "Hyperion by Dan Simmons",
+    "joined": "2024-04-22"
+  },
+  {
+    "id": "joakim-hillberg",
+    "name": "Joakim Hillberg",
+    "email": "joakim@hillberg.com",
+    "role": "Deep Thinker",
+    "avatar": "assets/images/placeholder-avatar.svg",
+    "bio": "Finds the layers beneath the layers. Every book is a puzzle to be decoded and every discussion an expedition into meaning.",
+    "favoriteBook": "Blindsight by Peter Watts",
+    "joined": "2024-05-15"
+  },
+  {
+    "id": "a-de-carvalho",
+    "name": "A. de Carvalho",
+    "email": "adecarvalho@gmail.com",
+    "role": "The Provocateur",
+    "avatar": "assets/images/placeholder-avatar.svg",
+    "bio": "Picks the books nobody else would dare suggest. Thrives on the uncomfortable and the thought-provoking.",
+    "favoriteBook": "The Three-Body Problem by Liu Cixin",
+    "joined": "2024-06-01"
+  }
+]

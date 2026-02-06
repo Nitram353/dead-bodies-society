@@ -1,0 +1,24 @@
+[
+  {
+    "id": "undaunted",
+    "title": "Undaunted",
+    "author": "Stephen Ambrose",
+    "year": 2024,
+    "pages": 320,
+    "genre": "Non-Fiction",
+    "status": "reading",
+    "cover": "assets/images/book-placeholder.svg",
+    "description": "A gripping account of courage and determination in the face of overwhelming odds. Stephen Ambrose brings history to life with his masterful storytelling."
+  },
+  {
+    "id": "some-people-need-killing",
+    "title": "Some People Need Killing",
+    "author": "Patricia Evangelista",
+    "year": 2023,
+    "pages": 384,
+    "genre": "Non-Fiction",
+    "status": "read",
+    "cover": "assets/images/book-placeholder.svg",
+    "description": "A searing investigation into extrajudicial killings. Patricia Evangelista's courageous journalism exposes the human cost of a brutal campaign."
+  }
+]

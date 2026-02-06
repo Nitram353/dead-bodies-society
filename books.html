@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books | The Dead Bodies Society</title>
+  <meta name="description" content="The Dead Bodies Society reading list - books we've read, are reading, and plan to read next.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages/books.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="star-field" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/logo.svg" alt="" width="36" height="36">
+        <span>DBS</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="members.html">Members</a>
+        <a href="books.html">Books</a>
+        <a href="meeting.html">Next Meeting</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section page-hero">
+      <div class="container">
+        <h1 class="animate-fade-in-up">The Reading List</h1>
+        <p class="page-subtitle animate-fade-in-up delay-1">Every book a new mission</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filters -->
+        <div class="book-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="reading">Reading Now</button>
+          <button class="filter-btn" data-filter="read">Completed</button>
+          <button class="filter-btn" data-filter="upcoming">Up Next</button>
+        </div>
+
+        <!-- Book Grid -->
+        <div id="books-grid" class="books-grid">
+          <!-- Books loaded dynamically -->
+        </div>
+        <p id="books-loading" class="text-center" style="color: var(--color-text-dim);">Loading library...</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Book Detail Modal -->
+  <div id="book-modal-overlay" class="modal-overlay">
+    <div class="modal">
+      <!-- Content injected by JS -->
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> The Dead Bodies Society</p>
+      <p class="footer-tagline">Made with starlight</p>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script type="module" src="js/books.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
